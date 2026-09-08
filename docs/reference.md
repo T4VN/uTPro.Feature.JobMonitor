@@ -2,27 +2,6 @@
 
 [← Back to README](../README.md)
 
-## Project structure
-
-```
-uTPro.Feature.JobMonitor/
-├── src/uTPro.Feature.JobMonitor/            # the shipped library (net9.0;net10.0)
-│   ├── Controllers/JobMonitorApiController.cs
-│   ├── Migrations/                          # durable-storage schema + handler
-│   │   ├── InitJobMonitor.cs
-│   │   └── JobMonitorMigrationHandler.cs
-│   ├── Models/                              # enums, Available<T>, DTOs, view models, options
-│   ├── Services/
-│   │   ├── JobMonitorComposer.cs
-│   │   ├── JobDiscoveryService.cs / ITimingReaderService...
-│   │   ├── ExecutionTracker.cs
-│   │   ├── InMemoryExecutionStore.cs / DurableExecutionStore.cs
-│   │   ├── NextRunEstimator.cs
-│   │   └── ManualTriggerService.cs
-│   └── wwwroot/                             # backoffice dashboard (Lit) + umbraco-package.json
-└── src/uTPro.Feature.JobMonitor.TestSite/   # runnable Umbraco test site with example jobs
-```
-
 ## Management API
 
 Base route: `/umbraco/management/api/v1/utpro/job-monitor`. All endpoints require Settings access.
@@ -41,17 +20,6 @@ Base route: `/umbraco/management/api/v1/utpro/job-monitor`. All endpoints requir
 - Legacy jobs are the `RecurringHostedServiceBase` derivations that are not modern-job wrappers.
 - Plain `IHostedService`s are excluded.
 - Each job gets a stable `JobKey` (full type name); results are de-duplicated and cached briefly.
-
-## Services & lifetimes
-
-| Service | Lifetime | Role |
-|---|---|---|
-| `IExecutionStore` | Singleton | `InMemoryExecutionStore` or `DurableExecutionStore` (per config). |
-| `IExecutionTracker` | Singleton | Records start/end telemetry through the store. |
-| `IJobDiscoveryService` | Singleton | Enumerates + classifies jobs (short-lived cache). |
-| `ITimingReaderService` | Singleton | Reads timing tolerantly (never throws). |
-| `INextRunEstimator` | Singleton | `lastStart + period`. |
-| `IManualTriggerService` | Singleton | Overlap/role-guarded on-demand run. |
 
 ## Database schema (durable storage only)
 
