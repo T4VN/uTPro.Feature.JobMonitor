@@ -1,5 +1,7 @@
 # uTPro Background Jobs Monitor for Umbraco
 
+**Documentation:** <https://docs.utpro.dev/uTPro.Feature.JobMonitor/>
+
 A read-and-trigger management UI for Umbraco recurring background jobs. Surfaces every recurring
 job registered in your site under a **Settings** dashboard — with timing parameters, execution
 telemetry the CMS does not persist natively, an estimated next run, server-role awareness, and an
@@ -78,7 +80,7 @@ All settings are optional, under `uTPro:Feature:JobMonitor` in `appsettings.json
 | `HistoryCapacity` | `50` | Max execution records retained per job. |
 | `DiscoveryCacheSeconds` | `30` | How long a discovery result is cached before re-enumeration. `0` disables caching. |
 
-See [Configuration](docs/configuration.md) and [Telemetry & Storage](docs/telemetry-and-storage.md).
+See [Configuration](https://docs.utpro.dev/uTPro.Feature.JobMonitor/configuration/) and [Telemetry & Storage](https://docs.utpro.dev/uTPro.Feature.JobMonitor/telemetry-and-storage/).
 
 ---
 

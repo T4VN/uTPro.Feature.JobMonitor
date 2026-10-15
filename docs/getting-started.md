@@ -1,6 +1,8 @@
+> **Rendered documentation:** [docs.utpro.dev](https://docs.utpro.dev/uTPro.Feature.JobMonitor/) is the canonical, always-current home of this page.
+
 # Getting Started
 
-[← Back to README](../README.md)
+[â† Back to README](../README.md)
 
 ## Install via NuGet
 
@@ -28,9 +30,9 @@ The package multi-targets both, so the correct dependencies restore automaticall
 
 ## Where it lives in the backoffice
 
-After install, open **Settings** → **Background Jobs Monitor** (under Advanced settings). The
+After install, open **Settings** â†’ **Background Jobs Monitor** (under Advanced settings). The
 dashboard requires access to the **Settings** section; grant it to a user group under
-**Users → User groups → _group_ → Sections** if needed.
+**Users â†’ User groups â†’ _group_ â†’ Sections** if needed.
 
 ## Reading the dashboard
 
@@ -43,7 +45,7 @@ The table lists one row per discovered recurring job:
 | **Job** | The job's full type name. |
 | **Model & capabilities** | `Modern` (full support) or `Legacy` (limited); badges show which capabilities apply (Listing, Timing, Trigger, Tracking). |
 | **Timing** | Period, delay and server roles. Any value that cannot be read shows as *Unavailable*. |
-| **Last run** | Start time (with your timezone), duration and outcome — or *Not yet recorded*. |
+| **Last run** | Start time (with your timezone), duration and outcome â€” or *Not yet recorded*. |
 | **Est. next run** | Most recent run start + period, labelled as an estimate, or *Unavailable*. |
 | **Action** | **Run now** for modern jobs; disabled for legacy/non-invocable jobs. |
 
@@ -52,12 +54,12 @@ that scheduled jobs do not run on this node, or that in-memory history resets on
 
 ## Modern vs legacy jobs
 
-- **Modern** — implements `Umbraco.Cms.Infrastructure.BackgroundJobs.IRecurringBackgroundJob`.
+- **Modern** â€” implements `Umbraco.Cms.Infrastructure.BackgroundJobs.IRecurringBackgroundJob`.
   Full monitoring: timing, telemetry and **Run now**.
-- **Legacy** — derives from `RecurringHostedServiceBase`. Listed with a *limited support* marker:
+- **Legacy** â€” derives from `RecurringHostedServiceBase`. Listed with a *limited support* marker:
   timing is read via reflection where possible and there is no **Run now**.
 
-No per-job wiring is needed — write jobs the standard Umbraco way and they appear after a restart.
+No per-job wiring is needed â€” write jobs the standard Umbraco way and they appear after a restart.
 
 ## Next steps
 
