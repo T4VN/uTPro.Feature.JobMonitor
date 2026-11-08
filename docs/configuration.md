@@ -2,7 +2,7 @@
 
 # Configuration
 
-[â† Back to README](../README.md)
+[← Back to README](../README.md)
 
 All settings are optional and live under the `uTPro:Feature:JobMonitor` section in
 `appsettings.json`. The defaults give a working, read-only, in-memory monitor with zero config.
@@ -47,8 +47,8 @@ How long (in seconds) a discovery result is cached before the package re-enumera
 jobs. Discovery resolves DI registrations and reads timing, so caching avoids repeating that work
 on every dashboard request.
 
-- `30` *(default)* â€” cache for 30 seconds.
-- `0` â€” disable caching (always enumerate fresh).
+- `30` *(default)* — cache for 30 seconds.
+- `0` — disable caching (always enumerate fresh).
 
 > New jobs are registered at application start, so a short cache never hides them beyond a restart.
 

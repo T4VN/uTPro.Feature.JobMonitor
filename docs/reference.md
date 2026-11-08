@@ -2,7 +2,7 @@
 
 # Reference
 
-[â† Back to README](../README.md)
+[← Back to README](../README.md)
 
 ## Management API
 
@@ -10,7 +10,7 @@ Base route: `/umbraco/management/api/v1/utpro/job-monitor`. All endpoints requir
 
 | Method | Route | Returns |
 |---|---|---|
-| `GET` | `jobs` | `JobListResponse` â€” jobs, count, current server role, whether the role runs jobs, storage mode. |
+| `GET` | `jobs` | `JobListResponse` — jobs, count, current server role, whether the role runs jobs, storage mode. |
 | `GET` | `jobs/{key}/history` | Recent `ExecutionRecordViewModel[]` for one job. |
 | `POST` | `jobs/{key}/run` | `202` started / `409` already-running / `409` role-not-permitted / `404` not found. |
 
@@ -25,8 +25,8 @@ Base route: `/umbraco/management/api/v1/utpro/job-monitor`. All endpoints requir
 
 ## Database schema (durable storage only)
 
-See [Telemetry & Storage â†’ the `uTProJobExecution` table](telemetry-and-storage.md#the-utprojobexecution-table).
+See [Telemetry & Storage → the `uTProJobExecution` table](telemetry-and-storage.md#the-utprojobexecution-table).
 
 ## Configuration
 
-See [Configuration](configuration.md) â€” section `uTPro:Feature:JobMonitor`.
+See [Configuration](configuration.md) — section `uTPro:Feature:JobMonitor`.

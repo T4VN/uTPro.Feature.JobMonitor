@@ -2,7 +2,7 @@
 
 # Telemetry & Storage
 
-[â† Back to README](../README.md)
+[← Back to README](../README.md)
 
 Umbraco does not persist per-job execution history. Background Jobs Monitor captures it by wrapping
 job execution and recording each run through an `IExecutionStore`. Two implementations ship with the
@@ -29,7 +29,7 @@ the dashboard always reads a consistent snapshot.
 - Bounded per-job ring buffer (`HistoryCapacity`, default 50).
 - Fast, zero setup, no schema.
 - **Resets when the application restarts.**
-- Reflects **only the current node** â€” not shared across a load-balanced cluster.
+- Reflects **only the current node** — not shared across a load-balanced cluster.
 
 The dashboard shows notices reflecting these limitations when in-memory storage is active.
 
@@ -67,7 +67,7 @@ databases (which have inconsistent `DateTimeOffset` support).
 Durable storage runs on **SQL Server**, **SQLite** and **PostgreSQL**. All access uses NPoco
 strongly-typed queries, so table and column identifiers are quoted per provider (PostgreSQL folds
 unquoted identifiers to lower-case). The schema is created via Umbraco's provider-agnostic migration
-builder â€” the same approach used by `uTPro.Feature.AuditLog` and `uTPro.Feature.SimpleFormBuilder`.
+builder — the same approach used by `uTPro.Feature.AuditLog` and `uTPro.Feature.SimpleFormBuilder`.
 
 ### PostgreSQL
 
