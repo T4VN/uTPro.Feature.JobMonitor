@@ -7,14 +7,14 @@ job registered in your site under a **Settings** dashboard — with timing param
 telemetry the CMS does not persist natively, an estimated next run, server-role awareness, and an
 authorized on-demand **Run now** action.
 
-Works with **Umbraco 16, 17 and 18** (multi-targeted `net9.0` / `net10.0`).
+Works with **Umbraco 17 and 18** (`net10.0`).
 
 Optional durable telemetry runs on **SQL Server**, **SQLite** and **PostgreSQL**.
 
 [![NuGet](https://img.shields.io/nuget/v/uTPro.Feature.JobMonitor.svg)](https://www.nuget.org/packages/uTPro.Feature.JobMonitor)
 [![NuGet Downloads](https://img.shields.io/nuget/dt/uTPro.Feature.JobMonitor.svg)](https://www.nuget.org/packages/uTPro.Feature.JobMonitor)
 [![Umbraco Marketplace](https://img.shields.io/badge/Umbraco-Marketplace-blue)](https://marketplace.umbraco.com/package/utpro.feature.jobmonitor)
-[![Umbraco 16+](https://img.shields.io/badge/Umbraco-16%2B-3544B1)](https://umbraco.com)
+[![Umbraco 17 & 18](https://img.shields.io/badge/Umbraco-17%20%26%2018-3544B1)](https://umbraco.com)
 [![License: Free (proprietary)](https://img.shields.io/badge/License-Free%20(proprietary)-green.svg)](LICENSE.txt)
 
 ![Background Jobs Monitor dashboard](https://raw.githubusercontent.com/T4VN/uTPro.Feature.JobMonitor/main/Image/Screenshots/dashboard.png)
@@ -51,7 +51,6 @@ automatically — no configuration or per-job registration required.
 
 | Umbraco | .NET | Target |
 |---|---|---|
-| 16 | .NET 9 | `net9.0` |
 | 17 & 18 | .NET 10 | `net10.0` |
 
 ---
@@ -103,7 +102,7 @@ disabled (the default) the package touches no schema.
 | [Telemetry & Storage](https://github.com/T4VN/uTPro.Feature.JobMonitor/blob/main/docs/telemetry-and-storage.md) | In-memory vs durable, the `uTProJobExecution` table, PostgreSQL, load-balancing |
 | [Manual Trigger (Run now)](https://github.com/T4VN/uTPro.Feature.JobMonitor/blob/main/docs/manual-trigger.md) | How Run now works, overlap/role guards, idempotency caution |
 | [Security & Permissions](https://github.com/T4VN/uTPro.Feature.JobMonitor/blob/main/docs/security.md) | Authorization model, what is read-only, accountability |
-| [Reference](https://github.com/T4VN/uTPro.Feature.JobMonitor/blob/main/docs/reference.md) | Project structure, API endpoints, discovery internals, database schema |
+| [Reference](https://github.com/T4VN/uTPro.Feature.JobMonitor/blob/main/docs/reference.md) | API endpoints, database schema, and configuration reference |
 
 ---
 

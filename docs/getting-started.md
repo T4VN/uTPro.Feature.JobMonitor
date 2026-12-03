@@ -10,12 +10,6 @@
 dotnet add package uTPro.Feature.JobMonitor
 ```
 
-Or add a project reference:
-
-```xml
-<ProjectReference Include="path/to/uTPro.Feature.JobMonitor.csproj" />
-```
-
 No configuration is required. On the next start, the package registers its dashboard and discovers
 your recurring background jobs automatically.
 
@@ -23,10 +17,7 @@ your recurring background jobs automatically.
 
 | Umbraco | .NET | Package target |
 |---|---|---|
-| 16 | .NET 9 | `net9.0` |
 | 17 & 18 | .NET 10 | `net10.0` |
-
-The package multi-targets both, so the correct dependencies restore automatically.
 
 ## Where it lives in the backoffice
 

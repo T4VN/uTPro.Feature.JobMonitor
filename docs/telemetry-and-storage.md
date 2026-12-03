@@ -4,9 +4,10 @@
 
 [← Back to README](../README.md)
 
-Umbraco does not persist per-job execution history. Background Jobs Monitor captures it by wrapping
-job execution and recording each run through an `IExecutionStore`. Two implementations ship with the
-package, selected by the [`Storage`](configuration.md#storage) setting.
+Umbraco does not persist per-job execution history. Background Jobs Monitor records execution
+history for manual triggers ("Run now") and any custom calls to `IExecutionTracker` /
+`IExecutionStore` (scheduled Umbraco runs are not automatically wrapped). Two store implementations
+ship with the package, selected by the [`Storage`](configuration.md#storage) setting.
 
 ## What is recorded
 
